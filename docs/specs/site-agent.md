@@ -8,14 +8,14 @@
 
 ## 1. Goal
 
-An agent that grows yangfanc.com on a schedule by building its own projects: complete, useful web apps on topics it chooses, each with a genuine use case, built the way Personal Finance was (spec first, then one milestone per run). Yangfan stays in control of what goes live.
+An agent that grows yangfanc.com with projects that are genuinely useful and impressive. It pitches bold ideas, Yangfan picks one, and it builds the pick the way Personal Finance was built (spec first, then one milestone per run). Yangfan stays in control of what gets built and what goes live.
 
 ## 2. Decisions
 
 | # | Question | Decision |
 |---|---|---|
 | 1 | How changes reach the site | **Pull request, reviewed by Yangfan.** The agent never pushes to `main` or deploys. Yangfan merges, then deploys with `deploy/deploy-site.sh`. |
-| 2 | Scope | **The agent's own projects.** It picks a topic with a clear use case, writes a spec, and builds it milestone by milestone under its own route; later runs build on top of it or start a new one. Personal Finance and Yangfan's workbench ideas are hands off. Changed 2026-11-22: the second dry run added a Debt Payoff tool to Personal Finance, which wasn't wanted. |
+| 2 | Scope | **The agent's own projects, on any topic.** Personal Finance and Yangfan's workbench ideas are hands off. |
 | 3 | Personal content | **Off-limits.** The agent never writes in Yangfan's voice or invents facts about Yangfan; it lists missing content under "For you". |
 | 4 | Ambition | **One milestone of a real app per run** (the first milestone of a new project must already be usable). The first dry run, limited to small polish, produced only a layout fix; that was too little. |
 | 5 | Where it runs | A scheduled Claude Code routine in the cloud, on the GitHub repo `YangfanCheng1/yangfan-space`. Yangfan's PC doesn't need to be on. |
@@ -24,6 +24,8 @@ An agent that grows yangfanc.com on a schedule by building its own projects: com
 | 8 | Infrastructure | Off-limits: `deploy/`, Docker, nginx, Google Cloud. |
 | 9 | Removing things | **Add and improve only.** The agent never deletes features, pages, sections or content; reworking something in place is fine if everything it did still works. |
 | 10 | Agent project pages | Each agent project gets a project card and page, marked "Built by the site agent — to rewrite in my own voice", with factual text only. |
+| 11 | Choosing projects | **Pitch first, Yangfan picks.** A pitch run proposes 3–5 bold ideas in a PR; Yangfan ticks one; build runs follow. Changed 2026-11-22 after the agent's own picks (a Debt Payoff tool, then Bake Planner) were judged useless. |
+| 12 | What projects may use | **Anything:** browser-only, live public data, AI (Claude API via a small server piece), or a backend. The agent writes the code; Yangfan sets up keys and cloud services. |
 
 ## 3. Rollout
 

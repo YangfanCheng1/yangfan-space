@@ -11,6 +11,7 @@ Newest first. The agent reads this before each run to know its projects and not 
 ## Rejected
 
 - 2026-11-22: Adding features to Personal Finance (a Debt Payoff tool). Personal Finance is Yangfan's project; build separate projects instead.
+- 2026-11-22: Bake Planner (a bread-baking schedule planner): "completely useless". More broadly, small single-purpose utilities. Pitches that went with it and should not come back: houseplant watering log, meal plan to shopping list, board game scorekeeper, recipe scaler, race pacer.
 
 ## Runs
 
