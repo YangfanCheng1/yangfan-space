@@ -15,6 +15,11 @@ Newest first. The agent reads this before each run to know its projects and not 
 
 ## Runs
 
+### 2026-11-22 (no PR, dry run): Pitches
+- Pitched four ideas in `docs/agent/pitches/2026-11-22.md`: Edit Storm (live Wikipedia breaking-news radar), Blunder Gym (chess drills from your own games), Upgrade Brief (what dependency upgrades will break in your code), Filing Redline (year-over-year redline of company annual reports).
+- Considered and cut: system design simulator, satellite pass finder, sunset quality forecast (each already has several good free tools); code review trainer (exists, and overlaps Upgrade Brief's audience); Postgres query-plan visualiser (PEV2 and pgMustard cover it); Hacker News thread summariser and arXiv digest (crowded); repository history animation (used once, not again); microphone intonation trainer (tuner apps cover most of it).
+- Next: waiting for Yangfan to tick one idea.
+
 ### 2026-11-22 (rehearsal, done by hand before the agent existed)
 - Hid "To write:" placeholder notes on the live site (still shown in `npm run dev`), plus the cards and list items that would be left empty.
 - Hid the home page "0 Posts" counter until there's a first post.
