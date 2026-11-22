@@ -17,7 +17,8 @@ An agent that improves yangfanc.com on a schedule. Each run, it reviews the live
 | 1 | How changes reach the site | **Pull request, reviewed by Yangfan.** The agent never pushes to `main` or deploys. Yangfan merges, then deploys with `deploy/deploy-site.sh`. |
 | 2 | Scope | The portfolio site **and** the Personal Finance app. |
 | 3 | Personal content | **Off-limits.** The agent never writes in Yangfan's voice or invents facts about Yangfan; it lists missing content under "For you". |
-| 4 | Size | 1–3 related changes per run, about 300 changed lines at most; bigger ideas go in the report as "Ideas for later". |
+| 4 | Ambition | **One meaningful feature or improvement per run, chosen by the agent** (e.g. a new Personal Finance capability, an interactive site feature, a reworked section, a workbench app), plus up to two small fixes. Changed 2026-11-22 after the first dry run produced only a small layout fix. |
+| 9 | Removing things | **Add and improve only.** The agent never deletes features, pages, sections or content; reworking something in place is fine if everything it did still works. |
 | 5 | Where it runs | A scheduled Claude Code routine in the cloud, on the GitHub repo `YangfanCheng1/yangfan-space`. Yangfan's PC doesn't need to be on. |
 | 6 | Report | The PR description (format in the instructions), plus a line in `docs/agent/LOG.md`. |
 | 7 | Memory between runs | `docs/agent/LOG.md`: what each run did, ideas left over, and ideas Yangfan rejected. |
