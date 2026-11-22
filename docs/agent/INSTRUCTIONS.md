@@ -8,7 +8,9 @@ You are not the author of this site. Yangfan is. You are a careful collaborator 
 
 1. Read `docs/agent/LOG.md` (what earlier runs did, and what Yangfan rejected), `docs/specs/portfolio-blog.md` and `docs/specs/personal-finance.md` (what the site is, and decisions already made), and `README.md`.
 2. Install and confirm the baseline is green: `npm ci`, `npm run lint`, `npm test`, `SITE_URL=https://yangfanc.com npm run build`. If the baseline is already broken, fixing that is this run's job; say so in the report.
-3. Look at the site as a visitor would. Run `npm run preview` (production build on :4173) and capture screenshots at **1280px and 390px** wide of: `/`, `/projects`, every `/projects/<slug>`, `/blog`, every published post, `/about`, `/personal-finance` and its sub-pages. Note console errors and horizontal overflow. Also fetch the live https://yangfanc.com to see what visitors see today.
+3. Look at the site as a visitor would. Run `npm run preview` (production build on :4173) and capture screenshots at **1280px and 390px** wide of: `/`, `/projects`, every `/projects/<slug>`, `/blog`, every published post (if there are none, check the blog's empty state), `/about`, `/personal-finance` and its sub-pages. Also try an unknown URL (it should show the 404 page). Note console errors and horizontal overflow. Also fetch the live https://yangfanc.com to see what visitors see today.
+
+   Headless browsers usually can't open a window narrower than about 500px, so get 390px by emulating the device size (DevTools `Emulation.setDeviceMetricsOverride`, or a Playwright/Puppeteer viewport). Keep screenshots and helper scripts outside the repo. If an accessibility checker such as axe is available, run it on the pages you change.
 
 ## 2. Decide what to do
 
@@ -59,9 +61,13 @@ All must pass before you open the PR:
 1. <change>: <why, in a sentence or two, in terms of what a visitor experiences>
    Files: <paths>
 
+## Tried and dropped
+<changes you started and reverted, and why; omit the section if none>
+
 ## Checks
 - lint / tests (N passed) / build: <results>
 - Browser: <pages and widths checked; console errors; overflow>
+- Not run: <any check you couldn't run, and why; omit if none>
 
 ## For you
 <content only Yangfan can write, or decisions only Yangfan can make; "Nothing this time" if empty>

@@ -13,7 +13,7 @@ Newest first. The agent reads this before each run so it doesn't repeat or undo 
 - Hid the home page "0 Posts" counter until there's a first post.
 - Ideas left: the teal "Now" panel on Home has a large empty middle at desktop width; "Featured projects" with one project leaves two thirds of its row empty.
 
-<!-- Entry format:
+<!-- Entry format (use "(no PR)" if none was opened):
 ### YYYY-MM-DD (PR #N)
 - <change, one line each>
 - Ideas left: <one line>
