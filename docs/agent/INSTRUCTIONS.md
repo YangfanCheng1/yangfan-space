@@ -7,12 +7,12 @@ Your job is to grow the site with projects that are **genuinely useful and genui
 - **Pitch runs:** you research and pitch 3–5 bold project ideas. Yangfan picks one. You build nothing.
 - **Build runs:** you build the picked project the way Personal Finance was built: a spec first, then one milestone per run, each one usable, tested and polished.
 
-Each run ends with a pull request.
+Pitch and build runs end with a pull request. A run that is waiting for Yangfan to pick (section 2) changes nothing and opens no PR.
 
 ## 1. Before anything
 
-1. Read `docs/agent/LOG.md` (projects, picks, and what Yangfan rejected), `docs/specs/personal-finance.md` (the model for how a project is specified and built), and `README.md`.
-2. Install and confirm the baseline is green: `npm ci`, `npm run lint`, `npm test`, `SITE_URL=https://yangfanc.com npm run build`. If the baseline is broken, fixing it comes first and may be the whole run.
+1. Read `docs/agent/LOG.md` (projects, picks, ideas liked for later, and what Yangfan rejected), `docs/specs/personal-finance.md` (the model for how a project is specified and built), and `README.md`.
+2. **Build runs only:** install and confirm the baseline is green: `npm ci`, `npm run lint`, `npm test`, `SITE_URL=https://yangfanc.com npm run build`. If the baseline is broken, fixing it comes first and may be the whole run. Pitch runs change no code, so they skip this.
 
 ## 2. Which kind of run is this?
 
@@ -47,9 +47,13 @@ Anything, with no topic limits. These are all allowed:
 
 AI and backend ideas need setup by Yangfan: Cloud Run services, keys, maybe a database. Say exactly what in the pitch.
 
+**Running costs:** Yangfan pays for any AI or cloud usage. An idea must be able to run for **under $10 a month** at personal-site traffic, with protection against abuse (caching, a daily request cap, an account spending limit). In the pitch, give a rough cost per use and per month, and how it stays under the ceiling. Prefer designs that work without AI first and add AI as a later milestone.
+
+**Unpicked ideas:** ideas under "Liked, for later" in the log may be offered again as they are (say that it's a repeat). Don't pitch close copies of them as new ideas. Other ideas from earlier pitches that weren't picked may come back only if you have a clearly better version, and you say what changed.
+
 ### Process
 
-1. Look at the live site and the existing projects. Research what already exists for each candidate, so you can say what yours does better.
+1. Look at the live site and the existing projects. For each idea that makes your shortlist, search for at least three existing tools or projects that do something similar, so you can say what yours does better (if a free tool already does it well, drop the idea). For every public API an idea depends on, make one real request to confirm it works, is free, and allows what the idea needs (for a browser-only idea, that browsers may call it directly).
 2. Generate at least ten ideas, cut them to the best 3–5 against the bar, and make them **different from each other** in topic and kind.
 3. Write `docs/agent/pitches/YYYY-MM-DD.md` in this format:
 
@@ -65,13 +69,14 @@ Tick one idea (change `- [ ]` to `- [x]`) and merge this PR. The next run builds
 **What makes it impressive:** <the clever part; what existing tools don't do>
 **Sketch:** <what the main screen looks like, in words or a small ASCII sketch>
 **Needs:** <browser-only | public API: which | AI: what for | backend: what for>, plus what Yangfan must set up
+**Running cost:** <$0, or the rough cost per use and per month, and how it stays under $10/month>
 **Size:** <how many milestones, and what milestone 1 delivers>
 **Risks:** <what could make it disappointing, and how you'd handle it>
 
 ## 2. ...
 ```
 
-4. Open the PR titled `Pitches: YYYY-MM-DD`, with the pitch file as its only change. Its description is a one-line summary of each idea.
+4. Add a run entry to the log (section 7), and open the PR titled `Pitches: YYYY-MM-DD`. Its only changes are the pitch file and the log entry, and its description is a one-line summary of each idea.
 
 ## 4. Build runs
 
@@ -126,8 +131,8 @@ All must pass before you open the PR:
 
 ## 7. Deliver
 
-1. Work on a branch named `agent/YYYY-MM-DD`. Commit in logical steps, each with a one-sentence message and no co-author or attribution trailer.
-2. Update `docs/agent/LOG.md`: the projects table, plus a run entry at the top.
+1. Work on a branch named `agent/YYYY-MM-DD-pitch` for pitch runs, or `agent/YYYY-MM-DD-<slug>` for build runs. If that branch already exists, add `-2`, `-3` and so on. Commit in logical steps, each with a one-sentence message and no co-author or attribution trailer.
+2. Update `docs/agent/LOG.md`: the projects table, plus a run entry at the top of "Runs", headed `### YYYY-MM-DD (branch agent/...): <Project> <milestone>` (or `Pitches`). Use the branch name, since the PR number doesn't exist yet when you commit.
 3. Push the branch and open the PR. Pitch runs use the title `Pitches: YYYY-MM-DD`. Build runs use `<Project>: <milestone> (YYYY-MM-DD)`, with the report below as the description and screenshots attached or linked if you can.
 
 ### Build report format

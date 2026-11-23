@@ -8,6 +8,12 @@ Newest first. The agent reads this before each run to know its projects and not 
 |---|---|---|---|---|
 | (none yet) | | | | |
 
+## Liked, for later
+
+Ideas Yangfan liked but hasn't picked yet. A pitch run may offer one again as it is (and say so), but shouldn't pitch close copies of it as new ideas.
+
+- 2026-11-22: Upgrade Brief (pitch 2026-11-22, idea 3). Waiting until Yangfan has an Anthropic API key.
+
 ## Rejected
 
 - 2026-11-22: Adding features to Personal Finance (a Debt Payoff tool). Personal Finance is Yangfan's project; build separate projects instead.
@@ -24,8 +30,8 @@ Newest first. The agent reads this before each run to know its projects and not 
 - Hid "To write:" placeholder notes on the live site (still shown in `npm run dev`), plus the cards and list items that would be left empty.
 - Hid the home page "0 Posts" counter until there's a first post.
 
-<!-- Run entry format (use "(no PR)" if none was opened):
-### YYYY-MM-DD (PR #N): <Project> <milestone>
+<!-- Run entry format:
+### YYYY-MM-DD (branch agent/...): <Project> <milestone, or "Pitches">
 - <what was built, one line each>
 - Next: <the next milestone, or ideas left>
 -->
