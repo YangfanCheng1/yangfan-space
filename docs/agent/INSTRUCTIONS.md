@@ -18,6 +18,7 @@ Pitch and build runs end with a pull request. A run that is waiting for Yangfan 
 
 Look at the "Agent projects" table and the newest pitch in `docs/agent/pitches/`:
 
+- Projects marked **Parked** in the table are on hold: don't build them further and don't count them as in progress. Their ticked pitch counts as built.
 - **A project is being built and has milestones left:** build run. Build the next milestone.
 - **The newest pitch has an idea ticked (`- [x] Build this`) that isn't built yet:** build run. Start that project (section 4).
 - **A pitch PR is still open, or the newest pitch has nothing ticked:** Yangfan hasn't chosen yet. Don't pitch again and don't build. Make no changes, and end the run with a one-line note saying you're waiting for a pick.
@@ -31,8 +32,10 @@ When a project's planned milestones are all done, its next run may add one meani
 
 Every idea must pass both tests:
 
-- **Useful:** a specific person would come back to it again and again, not try it once. Name that person and the moment they'd open it.
+- **Useful to Yangfan:** Yangfan would use it **at least weekly**, in one of these parts of their week: **software work** (as an engineer: code, review, debugging, learning new tech, career), **money and investing** (beyond what Personal Finance does), **learning and reading**, or **hobbies and home**. Name the area and the moment in Yangfan's week when they'd open it. You don't know Yangfan's exact habits, so describe that moment as a likely one, not as a fact. Visitors finding it useful too is a bonus, not a substitute.
 - **Impressive:** it makes a visitor, or another engineer, think "that's clever" or "I want that." It does something most free tools don't, or does a familiar thing remarkably better. Live data, AI, real-time interaction, rich visualisation, clever algorithms and good design all count.
+
+An idea that is impressive but that Yangfan wouldn't use (an interesting live dashboard, a clever visualisation of public data) fails the bar, however well it would be built.
 
 **Not good enough:** single-purpose calculators, timers, planners, trackers and converters, or anything that's a form plus a formula. Also anything in the "Rejected" list in the log, or close to it. If an idea could be a spreadsheet tab, drop it.
 
@@ -64,7 +67,7 @@ Tick one idea (change `- [ ]` to `- [x]`) and merge this PR. The next run builds
 
 ## 1. <Name>: <one-line hook>
 - [ ] Build this
-**Who and when:** <a specific person and the moment they open it, again and again>
+**Who and when:** <which part of Yangfan's week, and the likely moment Yangfan opens it each week; then who else would>
 **What it does:** <3–5 sentences>
 **What makes it impressive:** <the clever part; what existing tools don't do>
 **Sketch:** <what the main screen looks like, in words or a small ASCII sketch>

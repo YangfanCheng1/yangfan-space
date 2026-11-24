@@ -6,7 +6,7 @@ Newest first. The agent reads this before each run to know its projects and not 
 
 | Project | Route | Spec | Milestones done | Status |
 |---|---|---|---|---|
-| (none yet) | | | | |
+| Edit Storm | `/edit-storm` | on branch `agent/2026-11-22-edit-storm` (not merged) | M1 | **Parked** 2026-11-23: well built, but Yangfan judged it impressive rather than useful ("that just means how many edits are made for a Wikipedia page"). |
 
 ## Liked, for later
 
@@ -18,6 +18,7 @@ Ideas Yangfan liked but hasn't picked yet. A pitch run may offer one again as it
 
 - 2026-11-22: Adding features to Personal Finance (a Debt Payoff tool). Personal Finance is Yangfan's project; build separate projects instead.
 - 2026-11-22: Bake Planner (a bread-baking schedule planner): "completely useless". More broadly, small single-purpose utilities. Pitches that went with it and should not come back: houseplant watering log, meal plan to shopping list, board game scorekeeper, recipe scaler, race pacer.
+- 2026-11-23: Ideas that are impressive but that Yangfan wouldn't personally use, such as Edit Storm (a live dashboard of Wikipedia edit spikes).
 
 ## Runs
 
